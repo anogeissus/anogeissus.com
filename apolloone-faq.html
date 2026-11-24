@@ -142,6 +142,14 @@
             "@type": "Answer",
             "text": "ApolloOne 5.2 comes with 8 LUTs in the Starter category of Quick Edit's LUTs page. Free LUTs for ApolloOne (https://anogeissus.com/apolloone-free-luts.html) lists free LUT sources, Fujifilm's own film simulation LUTs among them, and how to import them. LUTs require the Pro Edition."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the selected tab hard to read in Dark Mode?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "With Reduce transparency turned on, macOS draws the selected tab light gray in Dark Mode, which makes its title hard to read. Open System Settings > Accessibility > Display and turn off Reduce transparency."
+          }
         }
       ]
     }
@@ -190,6 +198,7 @@
             <li><a href="#slideshow-music">Music not playing in Slideshow</a></li>
             <li><a href="#luts">Where can I get LUTs for ApolloOne?</a></li>
             <li><a href="#film-sim-histogram">Why does the histogram show HDR highlights with a Fujifilm film simulation?</a></li>
+            <li><a href="#selected-tab">Why is the selected tab hard to read in Dark Mode?</a></li>
         </ul>
 
         <h2 id="standard-edition">What is the difference between the free version and the Standard Edition?</h2>
@@ -339,6 +348,10 @@
         <h2 id="film-sim-histogram" style="scroll-margin-top: 60px">Why does the histogram show HDR highlights with a Fujifilm film simulation?</h2>
         <p>Fujifilm's film simulation LUTs are made for SDR. In HDR Mode, ApolloOne lifts the highlights into HDR with the photo's own HDR rendering, and keeps the film simulation's look below SDR white.</p>
         <p>The histogram shows what you see on screen, so in HDR Mode it includes those HDR highlights. With HDR Mode off, or in SDR Proof Mode, it shows the film simulation in SDR, as Fujifilm made it.</p>
+
+        <h2 id="selected-tab" style="scroll-margin-top: 60px">Why is the selected tab hard to read in Dark Mode?</h2>
+        <p>With Reduce transparency turned on, macOS draws the selected tab light gray in Dark Mode, which makes its title hard to read. ApolloOne uses the standard macOS tabs, so the fix is a macOS setting.</p>
+        <p>Open System Settings &gt; Accessibility &gt; Display and turn off <strong>Reduce transparency</strong>. The selected tab turns dark gray again.</p>
     </div>
 </section>
 
