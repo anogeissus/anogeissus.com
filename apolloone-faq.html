@@ -153,10 +153,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why do my HDR exports look SDR in Photos on iPhone until I zoom in?",
+          "name": "Why do my HDR exports look flat in Photos on iPhone until I zoom in?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For a JPEG with a gain map larger than about 24 megapixels, that preview is SDR. HEIC files show in HDR right away at any size. To view HDR exports on an iPhone, export as HEIC with Export as HDR turned on. If you need JPEG, resize the export to 24 megapixels or less, for example 6000 x 4000. HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later."
+            "text": "Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For photos larger than about 24 megapixels, that preview holds the HDR back: a JPEG with a gain map shows in SDR, and a HEIC shows limited HDR with paler highlight colors. To see the full HDR right away, export at 24 megapixels or less with Export as HDR turned on. In the Export dialog, set New size to Custom, choose Pixels and enter the long side: 6000 gives 24 megapixels for a 3:2 photo (6000 x 4000), and 4243 gives 12 megapixels (4243 x 2829), which looks much the same on a phone in a smaller file. HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later."
           }
         }
       ]
@@ -207,7 +207,7 @@
             <li><a href="#luts">Where can I get LUTs for ApolloOne?</a></li>
             <li><a href="#film-sim-histogram">Why does the histogram show HDR highlights with a Fujifilm film simulation?</a></li>
             <li><a href="#selected-tab">Why is the selected tab hard to read in Dark Mode?</a></li>
-            <li><a href="#iphone-photos-hdr">Why do my HDR exports look SDR in Photos on iPhone until I zoom in?</a></li>
+            <li><a href="#iphone-photos-hdr">Why do my HDR exports look flat in Photos on iPhone until I zoom in?</a></li>
         </ul>
 
         <h2 id="standard-edition">What is the difference between the free version and the Standard Edition?</h2>
@@ -362,9 +362,9 @@
         <p>With Reduce transparency turned on, macOS draws the selected tab light gray in Dark Mode, which makes its title hard to read. ApolloOne uses the standard macOS tabs, so the fix is a macOS setting.</p>
         <p>Open System Settings &gt; Accessibility &gt; Display and turn off <strong>Reduce transparency</strong>. The selected tab turns dark gray again.</p>
 
-        <h2 id="iphone-photos-hdr" style="scroll-margin-top: 60px">Why do my HDR exports look SDR in Photos on iPhone until I zoom in?</h2>
-        <p>Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For a JPEG with a gain map larger than about 24 megapixels, that preview is SDR. HEIC files show in HDR right away at any size.</p>
-        <p>To view HDR exports on an iPhone, export as HEIC with <strong>Export as HDR</strong> turned on. If you need JPEG, resize the export to 24 megapixels or less, for example 6000 &times; 4000.</p>
+        <h2 id="iphone-photos-hdr" style="scroll-margin-top: 60px">Why do my HDR exports look flat in Photos on iPhone until I zoom in?</h2>
+        <p>Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For photos larger than about 24 megapixels, that preview holds the HDR back: a JPEG with a gain map shows in SDR, and a HEIC shows limited HDR with paler highlight colors.</p>
+        <p>To see the full HDR right away, export at 24 megapixels or less with <strong>Export as HDR</strong> turned on. In the Export dialog, set <strong>New size</strong> to Custom, choose Pixels and enter the long side: 6000 gives 24 megapixels for a 3:2 photo (6000 &times; 4000), and 4243 gives 12 megapixels (4243 &times; 2829), which looks much the same on a phone in a smaller file.</p>
         <p>HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later.</p>
     </div>
 </section>
