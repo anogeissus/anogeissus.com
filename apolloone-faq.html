@@ -158,6 +158,14 @@
             "@type": "Answer",
             "text": "Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For photos larger than about 24 megapixels, that preview holds the HDR back: a JPEG with a gain map shows in SDR, and a HEIC shows limited HDR with paler highlight colors. To see the full HDR right away, export at 24 megapixels or less with Export as HDR turned on. In the Export dialog, set New size to Custom, choose Pixels and enter the long side: 6000 gives 24 megapixels for a 3:2 photo (6000 x 4000), and 4243 gives 12 megapixels (4243 x 2829), which looks much the same on a phone in a smaller file. HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later."
           }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does the red button hide the window instead of closing it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When only one ApolloOne window is open, the red button hides it and ApolloOne keeps running. Click ApolloOne in the Dock, or choose Window > Bring to Front, and the window comes back with the same tabs and photos. To close for real, use Close Window (Shift-Command-W), which leaves an empty window with the folder browser, or Close Tab (Command-W). With more than one window open, the red button closes the window. To quit ApolloOne, press Command-Q."
+          }
         }
       ]
     }
@@ -208,6 +216,7 @@
             <li><a href="#film-sim-histogram">Why does the histogram show HDR highlights with a Fujifilm film simulation?</a></li>
             <li><a href="#selected-tab">Why is the selected tab hard to read in Dark Mode?</a></li>
             <li><a href="#iphone-photos-hdr">Why do my HDR exports look flat in Photos on iPhone until I zoom in?</a></li>
+            <li><a href="#red-button">Why does the red button hide the window instead of closing it?</a></li>
         </ul>
 
         <h2 id="standard-edition">What is the difference between the free version and the Standard Edition?</h2>
@@ -366,6 +375,16 @@
         <p>Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For photos larger than about 24 megapixels, that preview holds the HDR back: a JPEG with a gain map shows in SDR, and a HEIC shows limited HDR with paler highlight colors.</p>
         <p>To see the full HDR right away, export at 24 megapixels or less with <strong>Export as HDR</strong> turned on. In the Export dialog, set <strong>New size</strong> to Custom, choose Pixels and enter the long side: 6000 gives 24 megapixels for a 3:2 photo (6000 &times; 4000), and 4243 gives 12 megapixels (4243 &times; 2829), which looks much the same on a phone in a smaller file.</p>
         <p>HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later.</p>
+
+        <h2 id="red-button" style="scroll-margin-top: 60px">Why does the red button hide the window instead of closing it?</h2>
+        <p>When only one ApolloOne window is open, the red button hides it and ApolloOne keeps running. Nothing is lost: click ApolloOne in the Dock, or choose <strong>Window &gt; Bring to Front</strong>, and the window comes back with the same tabs and photos.</p>
+        <p>To close for real:</p>
+        <ul>
+            <li><strong>Close Window</strong> (&#8679;&#8984;W) closes the window and leaves an empty one with the folder browser.</li>
+            <li><strong>Close Tab</strong> (&#8984;W) closes the current tab.</li>
+            <li>With more than one window open, the red button closes the window.</li>
+            <li>To quit ApolloOne, press &#8984;Q.</li>
+        </ul>
     </div>
 </section>
 
