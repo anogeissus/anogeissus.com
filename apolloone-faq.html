@@ -27,6 +27,10 @@
         .legal-content h2[id] {
             scroll-margin-top: 60px;
         }
+        .legal-content p.back-to-top {
+            font-size: 14px;
+            margin: 12px 0 0 0;
+        }
         @media (prefers-color-scheme: dark) {
             .faq-index {
                 background: #1d1d1f;
@@ -161,10 +165,10 @@
         },
         {
           "@type": "Question",
-          "name": "Why does the red button hide the window instead of closing it?",
+          "name": "Why does the red button hide the last window instead of closing it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "When only one ApolloOne window is open, the red button hides it and ApolloOne keeps running. Click ApolloOne in the Dock, or choose Window > Bring to Front, and the window comes back with the same tabs and photos. To close for real, use Close Window (Shift-Command-W), which leaves an empty window with the folder browser, or Close Tab (Command-W). With more than one window open, the red button closes the window. To quit ApolloOne, press Command-Q."
+            "text": "When more than one ApolloOne window is open, the red button closes a window as usual. Only the last window is hidden instead, and ApolloOne keeps running. Click ApolloOne in the Dock, or choose Window > Bring to Front, and the window comes back with the same tabs and photos. To close the last window for real, use Close Window (Shift-Command-W), which leaves an empty window with the folder browser, or Close Tab (Command-W). To quit ApolloOne, press Command-Q."
           }
         }
       ]
@@ -216,7 +220,7 @@
             <li><a href="#film-sim-histogram">Why does the histogram show HDR highlights with a Fujifilm film simulation?</a></li>
             <li><a href="#selected-tab">Why is the selected tab hard to read in Dark Mode?</a></li>
             <li><a href="#iphone-photos-hdr">Why do my HDR exports look flat in Photos on iPhone until I zoom in?</a></li>
-            <li><a href="#red-button">Why does the red button hide the window instead of closing it?</a></li>
+            <li><a href="#red-button">Why does the red button hide the last window instead of closing it?</a></li>
         </ul>
 
         <h2 id="standard-edition">What is the difference between the free version and the Standard Edition?</h2>
@@ -243,6 +247,7 @@
             <li>AI Image Metadata — detect and copy AI generation parameters (ComfyUI, A1111/Forge, Midjourney, NovelAI).</li>
             <li>Export image as WebP.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="pro-edition">What do I get with the Pro Edition?</h2>
         <p>Pro includes everything in the Standard Edition, and adds:</p>
@@ -277,6 +282,7 @@
             <li>JPEG and HEIC HDR gain map export.</li>
             <li>HDR Histogram, multi-band overexposure visualizer and EV readout.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="max-edition">What do I get with the Max Edition?</h2>
         <p>Max includes everything in the Standard and Pro Editions, and adds:</p>
@@ -294,27 +300,34 @@
         </ul>
         <p>Every installation begins with a 14-day Max Edition free trial. Nothing is charged when it ends; ApolloOne reverts to the Free Edition until you choose a subscription or a perpetual license.</p>
         <p>We do not quote prices here. Open the purchase window in ApolloOne and the App Store returns the price for your own country, in your own currency, with local taxes and fees already applied.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="perpetual-to-max">I own a Standard or Pro perpetual license. How do I move to Max?</h2>
         <p>There is an upgrade price for you. ApolloOne knows which license you already own, so it applies the reduced price itself. Choose <strong>ApolloOne &gt; Purchase Max Edition Perpetual License…</strong> and the price shown is the one for your license, returned by the App Store in your own currency for your own country.</p>
         <p>To try it first, <strong>ApolloOne &gt; 14-Day Max Edition Free Trial…</strong> gives you the Max Edition for two weeks, with nothing charged when it ends.</p>
         <p>The upgrade price is for perpetual owners. A Standard or Pro <em>subscription</em> does not qualify for it; see the next question for how subscriptions work.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="subscription-to-max">I subscribe to the Standard or Pro Edition. What do I do now?</h2>
         <p>There is nothing to cancel first. Standard, Pro and Max sit in one subscription group, so choosing <strong>ApolloOne &gt; 1-Year Max Subscription…</strong> is an upgrade within it. Apple stops your current subscription, refunds the unused part of it, and starts Max straight away, so you are not paying for two editions at once.</p>
         <p>You can also stay where you are. Your Standard or Pro subscription keeps working as before, and it covers the same features in Version 5 that it covers today. The Max features are additions on top of it.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="version-1">I purchased version 1.x, do I have to pay again for version 5?</h2>
         <p>There is no need to pay again. You receive a perpetual Standard Edition license in version 5, and every Standard Edition feature is available to you. Version 5 also starts with a 14-day Max Edition free trial, so you can try the Pro and Max features before deciding.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="version-2">I purchased version 2.x, do I have to pay again for version 5?</h2>
         <p>For version 2 paid users, you receive a perpetual license for the Standard Edition in version 5. Every feature you had in version 2 is still there, along with the new Standard Edition features. You can explore the Pro and Max features by starting the 14-day Max Edition free trial.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="standard-upgrade">I own a Standard Edition perpetual license. Can I upgrade to Pro or Max?</h2>
         <p>Yes, at any time. Choose <strong>ApolloOne &gt; Purchase Pro Edition Perpetual License…</strong> or <strong>ApolloOne &gt; Purchase Max Edition Perpetual License…</strong> and the price shown is already the upgrade price, since ApolloOne knows you own the Standard Edition.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="free-version">Can I use the free version indefinitely?</h2>
         <p>Sure you can! However, a message will popup reminding you to purchase a subscription after using the free version for 14 days. We hope you enjoy using ApolloOne!</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="new-mac">ApolloOne asks me to purchase again after moving to a new Mac</h2>
         <ul>
@@ -323,6 +336,7 @@
             <li>Make sure the App Store is signed in with the <strong>same Apple ID</strong> you used for the original purchase.</li>
             <li>Still locked out? <a href="contact.html">Contact us</a> with your original purchase date.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="purchase-fails" style="scroll-margin-top: 60px">I can't complete a purchase in ApolloOne</h2>
         <ul>
@@ -332,6 +346,7 @@
             <li>Still not working? Sign out of Media &amp; Purchases, restart your Mac, sign back in, and check your payment method.</li>
             <li>Still stuck? <a href="contact.html">Contact us</a>.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="app-language" style="scroll-margin-top: 60px">Can I use ApolloOne in a different language from my Mac?</h2>
         <ul>
@@ -342,11 +357,13 @@
             <li>Open ApolloOne again.</li>
             <li>To switch back, remove ApolloOne from that list.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="nas">Working with NAS</h2>
         <p>Apple has discontinued the support for AFP (Apple Filing Protocol) since macOS 10.9. Apple currently recommend SMB networking protocol when connecting to a NAS device. Current AFP implementation (up and including macOS Monterey and Ventura) is very buggy and can cause ApolloOne to appear to hang when accessing a NAS folder.</p>
         <p>To work around this bug, you need to remove all network folders you added in ApolloOne. Then login to your NAS and enable SMB protocol (if not already enabled). Then disable AFP protocol. You may lose connection to your NAS once AFP is disabled. You will need to reconnect to the NAS using Finder and macOS will use the SMB protocol instead.</p>
         <p>Once AFP is disabled, you can add your network folders back to Places in ApolloOne.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="jpeg-xl">Working with JPEG XL Files</h2>
         <p>ApolloOne may not be able to display metadata with certain JPEG XL files. You need to install CPAN Brotli module in order to decode these JPEG XL metadata.</p>
@@ -354,37 +371,43 @@
         <p><code>sudo cpan -i IO::Uncompress::Brotli</code></p>
         <p>You will be asked for your login password, assuming you have administrator privilege.</p>
         <p>This may take a few minutes to install. Once installation is complete, you should be able to see all the metadata with your JPEG XL files.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="slideshow-music">Music not playing in Slideshow</h2>
         <p>Under newer versions of macOS such as Sequoia, you may need to add permission to allow ApolloOne to access the music tracks and playlists in Apple Music. Usually, ApolloOne will prompt you for permission when you start the Slideshow to allow access to Apple Music. If you answered "Don't Allow", you can add this permission back later on under System Settings.</p>
         <p>Go to System Settings > Privacy & Security > Media & Apple Music</p>
         <p>Add ApolloOne to the list to allow access to Apple Music.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="luts" style="scroll-margin-top: 60px">Where can I get LUTs for ApolloOne?</h2>
         <p>ApolloOne 5.2 comes with 8 LUTs in the Starter category of Quick Edit's LUTs page. For more, <a href="apolloone-free-luts.html">Free LUTs for ApolloOne</a> lists free LUT sources, Fujifilm's own film simulation LUTs among them, and shows how to import them. LUTs require the Pro Edition.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="film-sim-histogram" style="scroll-margin-top: 60px">Why does the histogram show HDR highlights with a Fujifilm film simulation?</h2>
         <p>Fujifilm's film simulation LUTs are made for SDR. In HDR Mode, ApolloOne lifts the highlights into HDR with the photo's own HDR rendering, and keeps the film simulation's look below SDR white.</p>
         <p>The histogram shows what you see on screen, so in HDR Mode it includes those HDR highlights. With HDR Mode off, or in SDR Proof Mode, it shows the film simulation in SDR, as Fujifilm made it.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="selected-tab" style="scroll-margin-top: 60px">Why is the selected tab hard to read in Dark Mode?</h2>
         <p>With Reduce transparency turned on, macOS draws the selected tab light gray in Dark Mode, which makes its title hard to read. ApolloOne uses the standard macOS tabs, so the fix is a macOS setting.</p>
         <p>Open System Settings &gt; Accessibility &gt; Display and turn off <strong>Reduce transparency</strong>. The selected tab turns dark gray again.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
         <h2 id="iphone-photos-hdr" style="scroll-margin-top: 60px">Why do my HDR exports look flat in Photos on iPhone until I zoom in?</h2>
         <p>Photos on iPhone first shows its own preview of a photo, and loads the full file only when you zoom in. For photos larger than about 24 megapixels, that preview holds the HDR back: a JPEG with a gain map shows in SDR, and a HEIC shows limited HDR with paler highlight colors.</p>
         <p>To see the full HDR right away, export at 24 megapixels or less with <strong>Export as HDR</strong> turned on. In the Export dialog, set <strong>New size</strong> to Custom, choose Pixels and enter the long side: 6000 gives 24 megapixels for a 3:2 photo (6000 &times; 4000), and 4243 gives 12 megapixels (4243 &times; 2829), which looks much the same on a phone in a smaller file.</p>
         <p>HEIC exports with a Fujifilm film simulation need ApolloOne 5.2.2 or later.</p>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
 
-        <h2 id="red-button" style="scroll-margin-top: 60px">Why does the red button hide the window instead of closing it?</h2>
-        <p>When only one ApolloOne window is open, the red button hides it and ApolloOne keeps running. Nothing is lost: click ApolloOne in the Dock, or choose <strong>Window &gt; Bring to Front</strong>, and the window comes back with the same tabs and photos.</p>
-        <p>To close for real:</p>
+        <h2 id="red-button" style="scroll-margin-top: 60px">Why does the red button hide the last window instead of closing it?</h2>
+        <p>When more than one ApolloOne window is open, the red button closes a window as usual. Only the last window is hidden instead, and ApolloOne keeps running. Nothing is lost: click ApolloOne in the Dock, or choose <strong>Window &gt; Bring to Front</strong>, and the window comes back with the same tabs and photos.</p>
+        <p>To close the last window for real:</p>
         <ul>
             <li><strong>Close Window</strong> (&#8679;&#8984;W) closes the window and leaves an empty one with the folder browser.</li>
             <li><strong>Close Tab</strong> (&#8984;W) closes the current tab.</li>
-            <li>With more than one window open, the red button closes the window.</li>
             <li>To quit ApolloOne, press &#8984;Q.</li>
         </ul>
+        <p class="back-to-top"><a href="#top">&uarr; Back to top</a></p>
     </div>
 </section>
 
